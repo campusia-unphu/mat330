@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo con estos metadatos."
+title: "MAT-330"
+type: software
+authors:
+  - family-names: "González De La Cruz"
+    given-names: "Jaime Vladimir"
+    affiliation: "Universidad Nacional Pedro Henríquez Ureña (UNPHU)"
+    orcid: "https://orcid.org/0009-0004-3458-9578"
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+version: "1.0.0"
+date-released: "2026-12-14"
+url: "https://campusia-unphu.github.io/mat330/"
+repository-code: "https://github.com/campusia-unphu/mat330"
+license: MIT
