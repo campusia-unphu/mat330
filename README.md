@@ -1,5 +1,7 @@
 # MAT-330
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25211093.svg)](https://doi.org/10.5281/zenodo.25211093)
+
 Tutor de IA estructurado para **Estadística para Ingenieros (MAT-330)**, Ingeniería Civil, Universidad Nacional Pedro Henríquez Ureña (UNPHU). Aplicación web de un solo fichero: no necesita servidor ni instalación.
 
 **Usar la app:** https://campusia-unphu.github.io/mat330/
@@ -84,7 +86,7 @@ Basada en la Guía Docente y en el Programa de MAT-330 (Departamento de Matemát
 
 ## Cómo citar
 
-González De La Cruz, J. V. y Borrás Rocher, F. (2026). *MAT-330: tutor de IA estructurado de Estadística para Ingenieros* (v1.0.0) [Software]. (DOI en trámite)
+González De La Cruz, J. V. y Borrás Rocher, F. (2026). *MAT-330: tutor de IA estructurado de Estadística para Ingenieros* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25211093
 
 ## Licencia
 
